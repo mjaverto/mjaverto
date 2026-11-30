@@ -50,6 +50,7 @@ Builder, founder, and software systems person. I work on local-first AI tools, a
 <!-- contributing:end -->
 
 #### Mike's personal projects
+- [waycar/waycar-app](https://github.com/waycar/waycar-app) - Waycar: a native iPhone and iPad console for the coding agents on your own computers, over SSH and mosh.
 - [mjaverto/infinite-recall](https://github.com/mjaverto/infinite-recall) - Local-first macOS memory, screen/audio recall, transcription, and activity tooling.
 - [mjaverto/yearbird](https://github.com/mjaverto/yearbird) - Calendar visualization and Google OAuth/cloud-sync work.
 - [mjaverto/ace](https://github.com/mjaverto/ace) - Agent-context engine, renderers, CLI, scheduler, tests, and release pipeline.
