@@ -2,7 +2,7 @@
 
 [![GitHub @mjaverto](https://img.shields.io/badge/GitHub-@mjaverto-181717?style=flat&logo=github)](https://github.com/mjaverto) [![X @mikeaverto](https://img.shields.io/badge/X-@mikeaverto-000?style=flat&logo=x)](https://x.com/mikeaverto) [![Website](https://img.shields.io/badge/Web-mike.aver.to-0A66C2?style=flat)](https://mike.aver.to)
 
-Builder, founder, and software systems person. I work on local-first AI tools, agent orchestration, developer systems, and pragmatic product software.
+Builder, founder, and software systems person.
 
 #### Contributing to
 
